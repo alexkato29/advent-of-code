@@ -1,0 +1,9 @@
+from collections import Counter
+from math import prod
+
+from utils.puzzle_input import get_input
+
+puzzle_input: str = get_input(year=2026, day=1)
+counts = Counter(map(int, puzzle_input.split()))
+
+print(prod(val for val, _ in counts.most_common(3)))
